@@ -23,18 +23,6 @@ Il sito è disponibile in tre lingue (italiano, inglese, spagnolo) tramite un si
 - CSS (stili dedicati per ogni componente/pagina)
 - Vite (build tool)
 
-## Struttura del progetto
-
-```
-src/
-├── pages/              # Componenti di pagina (Home, Servizi, dettagli vari)
-├── components/         # Componenti condivisi (es. LanguageSwitcher)
-├── context/             # LanguageContext per la gestione multilingua
-├── translations.js     # Testi e contenuti tradotti per ogni pagina
-├── App.jsx             # Routing principale
-└── main.jsx            # Entry point dell'applicazione
-```
-
 ## Come avviare il progetto in locale
 
 ```bash
