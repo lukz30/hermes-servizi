@@ -1,16 +1,49 @@
-# React + Vite
+# Hermes Servizi 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sito vetrina multi-pagina realizzato in React per un'attività di servizi postali privati, pagamenti, telefonia, identità digitale e biglietteria viaggi.
 
-Currently, two official plugins are available:
+## Descrizione
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Il progetto presenta i servizi offerti dall'attività attraverso una homepage e diverse pagine di dettaglio dedicate a:
 
-## React Compiler
+- Servizi di ufficio (stampe, fotocopie, scansioni)
+- Telefonia e ricariche (attivazione SIM DIGI e Lyca Mobile)
+- Spedizioni e logistica (spedizioni nazionali/internazionali, punto di ritiro merce)
+- Pagamenti e servizi finanziari (PagoPA, bollettini, trasferimento denaro)
+- Identità digitale (SPID, PEC, Firma Digitale)
+- Viaggi e trasporti (biglietteria treni, pullman, traghetti)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Il sito è disponibile in tre lingue (italiano, inglese, spagnolo) tramite un sistema di internazionalizzazione basato su React Context, con un selettore di lingua accessibile da qualsiasi pagina.
 
-## Expanding the ESLint configuration
+## Tecnologie utilizzate
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- React Router (navigazione multi-pagina)
+- React Context API (gestione stato lingua)
+- CSS (stili dedicati per ogni componente/pagina)
+- Vite (build tool)
+
+## Struttura del progetto
+
+```
+src/
+├── pages/              # Componenti di pagina (Home, Servizi, dettagli vari)
+├── components/         # Componenti condivisi (es. LanguageSwitcher)
+├── context/             # LanguageContext per la gestione multilingua
+├── translations.js     # Testi e contenuti tradotti per ogni pagina
+├── App.jsx             # Routing principale
+└── main.jsx            # Entry point dell'applicazione
+```
+
+## Come avviare il progetto in locale
+
+```bash
+npm install
+npm run dev
+```
+
+## Come creare la build di produzione
+
+```bash
+npm run build
+```
