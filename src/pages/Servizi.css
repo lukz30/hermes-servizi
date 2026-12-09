@@ -254,26 +254,11 @@
   border-bottom: 1px solid rgba(255,255,255,0.08);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 640px) {
   .servizi-orari {
     padding: 24px 20px;
     flex-direction: column;
     align-items: center;
-    text-align: center;
-  }
-
-  .orari-body {
-    align-items: center;
-  }
-
-  .orari-row {
-    flex-direction: column;
-    align-items: center;
-    gap: 4px;
-  }
-
-  .orari-giorni {
-    min-width: unset;
   }
 }
 
@@ -297,7 +282,7 @@
   font-weight: 600;
   letter-spacing: 1.5px;
   text-transform: uppercase;
-  color: rgba(255,229,0,1);
+  color: rgba(255,255,255,0.35);
   margin: 0;
 }
 
@@ -307,13 +292,20 @@
   gap: 16px;
 }
 
-
+@media (max-width: 480px) {
+  .orari-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}
 
 .orari-giorni {
   font-size: 14px;
   font-weight: 600;
   color: rgba(255,255,255,0.6);
   min-width: 80px;
+  text-align: left;
 }
 .orari-fasce { display: flex; align-items: center; gap: 10px; }
 
@@ -327,9 +319,10 @@
 .orari-sep { color: rgba(255,255,255,0.25); font-size: 18px; }
 .orari-chiuso-row { margin-top: 2px; }
 .orari-chiuso {
-  font-size: 13px;
-  font-weight: 600;
-  color:#fff;
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0.3px;
 }
 
 /* ── Contatti Footer ── */
@@ -372,12 +365,10 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  text-decoration: underline;
-  text-decoration-color: rgba(255,229,0,0.5);
-  text-underline-offset: 3px;
+  text-decoration: none;
   color: rgba(255,255,255,0.75);
   font-size: 15px;
-  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+  transition: color 0.2s ease;
   min-height: 44px;
 }
 .contact-link:hover { color: #ffe500; }

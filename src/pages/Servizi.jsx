@@ -163,11 +163,17 @@ function Servizi() {
         <div className="orari-body">
           <p className="orari-label">Orari di apertura</p>
           <div className="orari-row">
-            <span className="orari-giorni">Lun – Sab</span>
+            <span className="orari-giorni">Lun – Ven</span>
             <div className="orari-fasce">
               <span className="orari-fascia">09:00 – 13:30</span>
               <span className="orari-sep">·</span>
-              <span className="orari-fascia">16:00 – 19:00</span>
+              <span className="orari-fascia">16:30 – 19:00</span>
+            </div>
+          </div>
+          <div className="orari-row">
+            <span className="orari-giorni">Sabato</span>
+            <div className="orari-fasce">
+              <span className="orari-fascia">09:00 – 13:30</span>
             </div>
           </div>
           <div className="orari-row orari-chiuso-row">
